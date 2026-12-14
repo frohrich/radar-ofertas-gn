@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Radar Ofertas GN - Plataforma independente de gerenciamento de ofertas para afiliados.">
+    <title>Radar Ofertas GN</title>
+
+    <style>
+        :root {
+            --background: #0b0e17;
+            --card: #151927;
+            --border: #292e40;
+            --purple: #8b5cf6;
+            --text: #f8fafc;
+            --muted: #a1a1b5;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 20px 8%;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: var(--purple);
+        }
+
+        nav a {
+            color: var(--muted);
+            text-decoration: none;
+            margin-left: 22px;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+            background: radial-gradient(
+                ellipse at top,
+                #28174c,
+                var(--background) 70%
+            );
+        }
+
+        .status {
+            display: inline-block;
+            padding: 6px 15px;
+            border: 1px solid #6543a7;
+            border-radius: 30px;
+            color: #c4b5fd;
+            font-size: 13px;
+        }
+
+        h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            margin: 20px 0;
+            line-height: 1.2;
+        }
+
+        h1 span {
+            color: var(--purple);
+        }
+
+        .hero p {
+            max-width: 720px;
+            margin: 20px auto 35px;
+            color: var(--muted);
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #7c3aed;
+            color: white;
+            text-decoration: none;
+            padding: 13px 25px;
+            border-radius: 9px;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #8b5cf6;
+        }
+
+        section {
+            max-width: 1200px;
+            margin: auto;
+            padding: 55px 24px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 35px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 25px;
+            border-radius: 14px;
+        }
+
+        .card h3 {
+            color: #c4b5fd;
+            margin-top: 0;
+        }
+
+        .card p {
+            color: var(--muted);
+            margin-bottom: 0;
+        }
+
+        .dashboard {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 25px;
+        }
+
+        .dashboard-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .metric {
+            background: #0e1220;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .metric small {
+            color: var(--muted);
+        }
+
+        .metric strong {
+            display: block;
+            font-size: 22px;
+            color: #c4b5fd;
+        }
+
+        .notice {
+            background: #171328;
+            border: 1px solid #493477;
+            border-radius: 12px;
+            padding: 25px;
+            color: #c4b5fd;
+        }
+
+        footer {
+            text-align: center;
+            padding: 35px 20px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                margin-top: 12px;
+            }
+
+            nav a {
+                margin: 0 15px 0 0;
+            }
+
+            .hero {
+                padding: 60px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Radar Ofertas GN</div>
+
+    <nav>
+        <a href="#recursos">Recursos</a>
+        <a href="#demonstracao">Demonstração</a>
+        <a href="#privacidade">Privacidade</a>
+    </nav>
+</header>
+
+<main>
+
+    <div class="hero">
+        <div class="status">
+            Plataforma em desenvolvimento
+        </div>
+
+        <h1>
+            Inteligência e automação<br>
+            para <span>afiliados</span>
+        </h1>
+
+        <p>
+            Uma plataforma independente desenvolvida
+            para organizar produtos, identificar oportunidades,
+            monitorar preços e preparar publicações promocionais
+            em um único ambiente.
+        </p>
+
+        <a class="button" href="#recursos">
+            Conheça a plataforma
+        </a>
+    </div>
+
+    <section id="recursos">
+        <h2>Recursos da plataforma</h2>
+
+        <div class="grid">
+
+            <article class="card">
+                <h3>Radar de oportunidades</h3>
+                <p>
+                    Organização e classificação de produtos,
+                    descontos e oportunidades de divulgação.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Gerador de publicações</h3>
+                <p>
+                    Preparação de mensagens promocionais
+                    com imagens, títulos, preços e links
+                    oficiais de afiliados.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Monitoramento de preços</h3>
+                <p>
+                    Histórico de preços, identificação
+                    de alterações e alertas utilizando
+                    fontes de dados autorizadas.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Gerenciamento de cupons</h3>
+                <p>
+                    Organização de cupons, condições
+                    promocionais e períodos de validade.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Fila de publicações</h3>
+                <p>
+                    Planejamento, aprovação e organização
+                    das publicações em canais de divulgação.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Gestão da operação</h3>
+                <p>
+                    Administração de produtos, canais,
+                    usuários e indicadores operacionais.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="demonstracao">
+        <h2>Visão geral do sistema</h2>
+
+        <div class="dashboard">
+
+            <div class="dashboard-header">
+                <h3>Painel Radar Ofertas</h3>
+                <span class="status">
+                    Prévia ilustrativa
+                </span>
+            </div>
+
+            <div class="grid">
+
+                <div class="metric">
+                    <small>Produtos</small>
+                    <strong>Gerenciamento</strong>
+                </div>
+
+                <div class="metric">
+                    <small>Ofertas</small>
+                    <strong>Monitoramento</strong>
+                </div>
+
+                <div class="metric">
+                    <small>Publicações</small>
+                    <strong>Agendamento</strong>
+                </div>
+
+                <div class="metric">
+                    <small>Mensagens</small>
+                    <strong>Automação</strong>
+                </div>
+
+            </div>
+        </div>
+
+        <p style="color: #a1a1b5">
+            O sistema administrativo funciona atualmente
+            em ambiente privado. Esta página apresenta
+            sua finalidade e seus principais recursos.
+            As integrações externas estão em fase de
+            configuração e validação.
+        </p>
+
+    </section>
+
+    <section id="privacidade">
+        <h2>Privacidade e integração</h2>
+
+        <div class="notice">
+            O Radar Ofertas GN é um projeto independente,
+            destinado à gestão de uma operação de afiliados.
+
+            O acesso às informações do Mercado Livre será
+            realizado conforme as permissões concedidas
+            e as regras aplicáveis às suas APIs.
+
+            Esta página pública não coleta credenciais,
+            senhas, informações de compradores ou
+            tokens de autenticação.
+        </div>
+
+        <p style="color: #a1a1b5">
+            O aplicativo não representa oficialmente
+            o Mercado Livre e não possui vínculo
+            institucional com a empresa.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    Radar Ofertas GN &copy; 2026
+    <br>
+    Projeto independente de gerenciamento de ofertas.
+</footer>
+
+</body>
+</html>
